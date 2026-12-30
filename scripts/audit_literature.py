@@ -81,7 +81,7 @@ def main():
     add_check("AUD-09", "2611.37926 (Zambrini Cruzeiro 2026, abstract & Eq. 70)",
               "10x3 PM qubit facet threshold 0.6373835250 vs exact 6/(6*sqrt(2)+4*sqrt(3)-6)",
               0.6373835250, flint.arb(6)/(6*a2 + 4*a3 - 6), 5e-10,
-              "EXACT MATCH: same algebraic constant arises for 3 orthogonal Alice axes vs all S^2 in Bell scenario (Thm 1a) and #653's 7-axis menu!")
+              "EXACT MATCH: same algebraic constant as #653 (paper/seven.tex, 3-coord 10-Bob-axis bound; reproduced as Thm 1a).")
     add_check("AUD-10", "PCR-653 & #1060/#1299 (prior OpenRSI-Physics results)",
               "Strict quantitative separation delta_sep = eta_eq_low(653) - 2*eta_one_up(1060)/(1+eta_one_up(1060)) vs #653's gap",
               0.0005897, flint.arb("0.769362571549") - 2*flint.arb("0.623723878097")/(1 + flint.arb("0.623723878097")), 0.05,

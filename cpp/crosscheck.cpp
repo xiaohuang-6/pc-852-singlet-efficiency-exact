@@ -221,6 +221,15 @@ static int main_checks() {
     long double sat_score = eta_3orth_one * (6.0L*s2 + 4.0L*s3 - 6.0L);
     require(std::abs(sat_score - 6.0L) < 1e-15L, "Saturation negative control failed");
 
+    // 5. Exact Werner (eta, 1) crossover check: I_{3x10} == CHSH at eta = sqrt(2/3)
+    const long double eta_wcross = std::sqrt(2.0L / 3.0L);
+    const long double v_chsh_c = 1.0L / (s2 * eta_wcross);
+    const long double v_i3x10_c = 6.0L * (1.0L + eta_wcross) / ((6.0L*s2 + 4.0L*s3) * eta_wcross);
+    require(std::abs(v_chsh_c - v_i3x10_c) < 1e-16L, "Werner crossover mismatch");
+    const long double v_chsh_817 = 1.0L / (s2 * 0.817L);
+    const long double v_i3x10_817 = 6.0L * (1.0L + 0.817L) / ((6.0L*s2 + 4.0L*s3) * 0.817L);
+    require(v_chsh_817 < v_i3x10_817, "Werner 0.817 ordering failed");
+
     std::cout << std::setprecision(16)
               << "CPP17_CROSSCHECK PASS\n"
               << "  I3x10_local_max=" << max_i3x10 << " sat=" << sat_i3x10 << "/27\n"

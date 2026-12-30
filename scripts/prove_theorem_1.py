@@ -2,19 +2,23 @@
 """Theorem 1 — Exact critical detection efficiencies for 3 orthogonal Alice axes
 {e_x, e_y, e_z} against all projective Bob directions y in S^2.
 
-Proves (100% zero-gap exact proofs over ALL y in S^2):
-  (1a) One perfect detector:
+Scope & prior-art credit (#653 / PCR-653, Yi Tang):
+  (1a) One perfect detector (REPRODUCTION credited to #653, paper/seven.tex,
+       "The short one-perfect upper bound", and matching Zambrini Cruzeiro
+       arXiv:2611.37926 Eq. (70)):
        eta_one*(3-orth, S^2) = 6 / (6*sqrt(2) + 4*sqrt(3) - 6)
-                             = (-21 + 3*sqrt(2) + 10*sqrt(3) + 12*sqrt(6)) / 47
+                             = (-21 + 3*sqrt(2) + 10*sqrt(3) + 12*sqrt{6}) / 47
                              = 0.6373835250256637...
-       Upper bound: exact 3x10 integer Bell inequality I_{3x10} <= 6 (all 27
-                    Alice ternary words checked; all 26 nonzero saturate 6).
-       Lower bound: exact 3-orbit O_h zonotope Z = p1*Z1 + p2*Z2 + p3*Z3.
-                    All 4 O_h face-normal orbits from cross products g_i x g_j
-                    satisfy h_Z(n) >= eta * ||n||, so eta*S^2 subset Z.
-       Redundancy corollary: equals #653's 7-axis (3 coord + 4 body diag) value.
+       Note: I_{3x10} <= 6 is literally #653's 3-coordinate-axis, 10-Bob-axis
+       inequality multiplied by 6 (all 27 Alice ternary words checked; 26
+       nonzero saturate 6), and restricting #653's 7-axis local model to the
+       3 coordinate axes already attains the lower bound. Here we independently
+       reproduce and certify it via the explicit 3-orbit O_h zonotope
+       Z = p1*Z1 + p2*Z2 + p3*Z3 across all 4 face-normal orbits.
 
-  (1b) Two equal detectors:
+  (1b) Two equal detectors (exact value 2/(1+sqrt(2)) was already exact in
+       #653 for two orthogonal Alice axes; the NEW part here is the explicit
+       local model covering the THIRD orthogonal Alice axis over all y in S^2):
        eta_equal*(3-orth, S^2) = 2*(sqrt(2) - 1) = 2 / (1 + sqrt(2))
                                = 0.8284271247461901...
        Upper bound: 2-axis Eberhard/CHSH lossy inequality on {e_x, e_y}
@@ -137,8 +141,9 @@ def verify_1a():
         "orbit_probs_symbolic": {"p1": str(sp.simplify(p1)), "p2": str(sp.simplify(p2)), "p3": str(sp.simplify(p3))},
         "orbit_probs_arb": {"p1": arb_interval_str(ap1), "p2": arb_interval_str(ap2), "p3": arb_interval_str(ap3)},
         "zonotope_face_orbits": face_results,
-        "compare_7axis_pcr653": "6/(6*sqrt(2)+4*sqrt(3)-6)",
-        "redundancy_exact_diff": str(sp.simplify(eta_expr - sp.Rational(6)/(6*s2+4*s3-6))),
+        "compare_pcr653_seven_tex": "6/(6*sqrt(2)+4*sqrt(3)-6)",
+        "pcr653_reproduction_exact_diff": str(sp.simplify(eta_expr - sp.Rational(6)/(6*s2+4*s3-6))),
+        "prior_art_status": "REPRODUCTION_CREDITED_TO_PCR653_SEVEN_TEX_AND_2611_37926",
         "all_y_proof_status": "EXACT_ALL_S2_ZERO_GAP",
     }
 

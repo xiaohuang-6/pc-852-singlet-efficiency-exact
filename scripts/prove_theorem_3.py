@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Theorem 3 — Exact 2D (eta_A, eta_B) phase-boundary geometry, generalized
-one-use role-exchange polytope, strict quantitative separation, and Werner-state
-critical visibility curves v*(eta_A, eta_B).
+"""Theorem 3 — 2D (eta_A, eta_B) phase-boundary geometry, one-use role-exchange
+region (credited to #653, paper/exchange.tex), strengthened numerical separation
+combining #653 with #1060/#1299, and Werner-state critical visibility curves
+v*(eta_A, eta_B).
 
-No overlap with #305, #410, #653, #1060/#1299, or #1389:
-  - Uses SymPy 1.14.0 + 80-dps python-flint arb to certify the exact 2D area
-    enclosure of the remaining open (eta_A, eta_B) region in (0, 1]^2 across
-    published bounds (BGSS 2007, MPRG 2002, I_{3x10}, #305, #410, #653, #1060/#1299).
-  - Computes the exact generalized one-use post-processing curve
-    eta_B_max(eta_A; theta) for ANY external local processing of a single copy
-    of a one-perfect table (theta, 1) preserving misses on the lossy side,
-    and proves exact quantitative separation delta_sep >= 0.001097303755 using
-    PCR-653 (eta_equal >= 0.769362571549) and #1060/#1299 (eta_one < 0.623723878097)
-    — strictly strengthening #653's separation by >86%!
-  - Derives exact closed-form Werner-state visibility upper curves
-    v*(eta_A, eta_B) <= (L + p_A*eta_A + p_B*eta_B) / (Q*eta_A*eta_B)
-    for I_3322, I_{3x10}, and Eberhard/CHSH, plus exact local-model inner curves
-    from the Gisin-Gisin (1999) and Pirinen (2026) / #653 constructions.
+Prior-art credit:
+  - Theorem 3.1's necessary and sufficient one-use region
+    1/eta_A + 1/eta_B >= 1 + 1/theta is already proved in #653 (paper/exchange.tex).
+  - Building on #653 (eta_equal >= 0.769362571549) and #1060/#1299
+    (eta_one < 0.623723878097), we compute:
+    (a) Exact closed-form unit-square area A_conv(theta) of the #653 region.
+    (b) Exact single-branch excluded areas for BGSS 2007, MPRG 2002,
+        Eberhard/CHSH, and I_{3x10} (6x #653 paper/seven.tex).
+    (c) Strengthened separation delta_sep >= 0.001099092135 (1.864x #653 alone).
+    (d) Exact closed-form Werner-state visibility upper curves
+        v*(eta_A, eta_B) for Eberhard/CHSH, I_3322, and I_{3x10}, including the
+        exact symbolic crossover eta_cross = sqrt(2/3) on (eta, 1).
 """
 import json, math, os
 import sympy as sp
@@ -203,10 +202,28 @@ def main():
     #   v <= (a + b - a*b) / (sqrt(2) * a * b)!
     #   Check at (1, 1): 1/sqrt(2) = 0.707107 (exact famous CHSH Werner visibility 1/sqrt(2)!!)!
     #   Check at (2/(1+s2), 2/(1+s2)): (2e - e^2)/(s2*e^2) = (2/e - 1)/s2 = (s2)/s2 = 1.000000!!
+    # Exact symbolic crossover on (eta, 1): v_I3x10(eta, 1) == v_CHSH(eta, 1) <=> eta = sqrt(2/3)!
+    e_sym = sp.Symbol("eta", positive=True)
+    s2_sp, s3_sp = sp.sqrt(2), sp.sqrt(3)
+    v_chsh_1 = 1 / (s2_sp * e_sym)
+    v_i3x10_1 = 6 * (1 + e_sym) / ((6 * s2_sp + 4 * s3_sp) * e_sym)
+    v_i3322_1 = (2 * e_sym + 2) / (5 * e_sym)
+    cross_sols = sp.solve(sp.Eq(v_i3x10_1, v_chsh_1), e_sym)
+    assert len(cross_sols) == 1
+    assert sp.simplify(cross_sols[0] - sp.sqrt(sp.Rational(2, 3))) == 0
+    # Verify v_I3x10(eta, 1) < v_I3322(eta, 1) for all eta > 0 (since 6*sqrt(2)+4*sqrt(3) > 15)
+    assert sp.simplify((6 * s2_sp + 4 * s3_sp) - 15) > 0
+    a_cross = (flint.arb(2) / 3).sqrt()
+    a_eta_lo_w = flint.arb(6) / (6 * a2 + 4 * a3 - 6)
+    e817 = flint.arb("0.817")
+    v_chsh_817 = 1 / (a2 * e817)
+    v_i3x10_817 = 6 * (1 + e817) / ((6 * a2 + 4 * a3) * e817)
+    assert v_chsh_817 < v_i3x10_817
     werner_samples = {}
     for nm_pt, aa, bb in [("(1,1)", flint.arb(1), flint.arb(1)),
                           ("(0.9,0.9)", flint.arb("0.9"), flint.arb("0.9")),
                           ("(0.85,0.85)", flint.arb("0.85"), flint.arb("0.85")),
+                          ("(0.817,1)", e817, flint.arb(1)),
                           ("(0.8,1)", flint.arb("0.8"), flint.arb(1)),
                           ("(0.7,1)", flint.arb("0.7"), flint.arb(1)),
                           ("(0.65,1)", flint.arb("0.65"), flint.arb(1))]:
@@ -223,6 +240,7 @@ def main():
     assert abs(float(werner_samples["(1,1)"]["I3322"]["mid"]) - 0.8) < 1e-11
 
     out = {
+        "one_use_region_credit": "PCR-653 (#653, paper/exchange.tex): 1/eta_A + 1/eta_B >= 1 + 1/theta (necessary and sufficient)",
         "one_use_curve": "eta_B = theta*eta_A / ((1+theta)*eta_A - theta), theta <= eta_A <= 1",
         "one_use_silence": "s = 1 - eta_A*eta_B/theta >= 0",
         "one_use_weight": "w = (eta_B - theta)/((1-theta)*eta_B) in [0,1]",
@@ -240,6 +258,12 @@ def main():
         },
         "excluded_areas_unit_square": area_table,
         "inner_conv_areas_unit_square": inner_areas,
+        "werner_one_perfect_window": {
+            "eta_lower_v_lt_1": arb_iv(a_eta_lo_w, 15),
+            "eta_upper_beats_CHSH_exact": "sqrt(2/3)",
+            "eta_upper_beats_CHSH_arb": arb_iv(a_cross, 15),
+            "check_eta_0817_CHSH_lt_I3x10": True,
+        },
         "werner_visibility_bounds": werner_samples,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

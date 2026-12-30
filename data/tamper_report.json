@@ -1,6 +1,6 @@
 {
-  "total": 42,
-  "rejected": 42,
+  "total": 43,
+  "rejected": 43,
   "tests": [
     {
       "name": "T01_I3x10_forged_L5",
@@ -168,6 +168,10 @@
     },
     {
       "name": "T42_MPRG_weak_penalty_2",
+      "rejected": true
+    },
+    {
+      "name": "T43_werner_0818_claim_rejected",
       "rejected": true
     }
   ]

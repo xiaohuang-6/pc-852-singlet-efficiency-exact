@@ -5,8 +5,8 @@
       "sha256": "ba437a33bf9dc9227848b871af2939b9bbb522d587639053f20f228d52b0463d"
     },
     "README.md": {
-      "bytes": 4092,
-      "sha256": "9b9f924f700f48b19d9e41051193f04e27e6ab65b4032b4dbf72365a560f6a3f"
+      "bytes": 4545,
+      "sha256": "cd2612ec2fe26845acca986815546eaacf2ff5dd7f546387c701cf04f0dfa7fb"
     },
     "certificates/cert_3equat_equal.json": {
       "bytes": 864,
@@ -17,28 +17,28 @@
       "sha256": "412039881f1d9459fa661e341879057b94546150a3694bb9b119cc04e8fa35d1"
     },
     "cpp/crosscheck.cpp": {
-      "bytes": 13123,
-      "sha256": "6adbdbb89e6bda9853e19afe4e83f3f6873c594afce177c1c03b2550f3b0e229"
+      "bytes": 13730,
+      "sha256": "37dd280b6009f93ded02d9dbe692d4f046049f7540fc47efb4c9fad96394b7aa"
     },
     "data/audit_report.json": {
-      "bytes": 7803,
-      "sha256": "4e17cfda27a0d9ee3c10b3484fc092f3eff10c8e6740e0b52ca6fc38b93da639"
+      "bytes": 7783,
+      "sha256": "6fdb8997328fc98f43547e1e06f9cf8843cfccf433c914c11346e1d627f0f001"
     },
     "data/results_t1.json": {
-      "bytes": 3855,
-      "sha256": "11afe6b21cef1fc82d778ca142b93e8b21439039242f2a3d009f05bd6dca835a"
+      "bytes": 3952,
+      "sha256": "be82d8a130ec2851b9e9c16e4e8fdb882b37bcef79d9f3d0f51181d875a679a3"
     },
     "data/results_t2.json": {
       "bytes": 1520,
       "sha256": "68070643f2dde5afe11ee9eb212ac5c58b9b095abe5ed48df3b3cb3712fde69b"
     },
     "data/results_t3.json": {
-      "bytes": 9336,
-      "sha256": "1910c6a120ef294eed2a367f16f42015bfaafff9a80cbd00e785b3289d6989fe"
+      "bytes": 10461,
+      "sha256": "fce38e0a526bea45d6690c09d693e1e0e45eab0d45d9e8214794dde080bc6124"
     },
     "data/tamper_report.json": {
-      "bytes": 3371,
-      "sha256": "67713b1edd09d2502a2a02b3e39adaee970286f1e1f0a467e52f1db9c7793213"
+      "bytes": 3455,
+      "sha256": "f9ad648a5d8e8e5e02722e46c6891d159717c400271fca1178774f6db77f1a19"
     },
     "figures/phase_diagram.png": {
       "bytes": 218198,
@@ -49,16 +49,16 @@
       "sha256": "7910c9dc77821a5f200168ff840ba5c8ad527a0f070c79a395167caa18fccc72"
     },
     "log.md": {
-      "bytes": 6390,
-      "sha256": "cb66dbbb4d55fad8072fe0c58f93e5f08efaced19a94e7ed73b2ebb4e9463d6e"
+      "bytes": 7539,
+      "sha256": "bd7f4238a7ee97970a22f2db9bf5b821f70c3eefdce7db0398ae6cfe28398294"
     },
     "proof.md": {
-      "bytes": 13186,
-      "sha256": "69d27dd845067d087e97f93343eeda7629ade158d508d8a016bde71d2517c9e2"
+      "bytes": 15101,
+      "sha256": "0397d50638464439fcd9009bffcd77b258f0c003de9dfe24eb9f4a6085edfb4c"
     },
     "scripts/audit_literature.py": {
-      "bytes": 9307,
-      "sha256": "2a1459363a1105b5f8f761d9196aa1f403b105a1a0f49b6ba28194cd4d1b7b05"
+      "bytes": 9287,
+      "sha256": "f2e571314d5e6ad00723ce1ab963ab25ab535820df1523a87b6093e94a7bf676"
     },
     "scripts/check_hygiene.py": {
       "bytes": 4084,
@@ -69,28 +69,28 @@
       "sha256": "e709f5c7d923c91fb2e632cf6896c95d896f320127a337a41179b0db933d221a"
     },
     "scripts/prove_theorem_1.py": {
-      "bytes": 15701,
-      "sha256": "f52f47afc3da8eccb8bcffc7e3897c203ab019a2acfc14fe55d83a7d1c51f8fb"
+      "bytes": 16146,
+      "sha256": "cab0f51d64c5683ac2b73c30ccd100dc9389d3bd127689f08d3fdec5369a92b8"
     },
     "scripts/prove_theorem_2.py": {
       "bytes": 28519,
       "sha256": "691aa2413d456ddd2705a3064834b13f555dd7559c2c52ada3de83473bf5c7cc"
     },
     "scripts/prove_theorem_3.py": {
-      "bytes": 13967,
-      "sha256": "bf0728eec07d0ebf3c44279c0f7706a75696f40885425473deb1e8b67f1f8077"
+      "bytes": 15137,
+      "sha256": "37cb627fe4c53493cf426f102ac78ae89d79cfab3068d2c7c20c18cc5cc494ab"
     },
     "scripts/tamper_tests.py": {
-      "bytes": 11471,
-      "sha256": "bff90ffc140d230e21c62a164d00d4fc3724e085d6c5af131998c2dbd124e55c"
+      "bytes": 11977,
+      "sha256": "64b1d9f76bf0262c9ca1b23f01e20e3bcbcdd05f0b960fd76856bec6240f965b"
     },
     "trace/events.jsonl": {
-      "bytes": 3688,
-      "sha256": "4162ad63a9dd4bbc6b5bcaee692975f7a1c8106f2bcb75f1245ea6b8c1ebaaf7"
+      "bytes": 4295,
+      "sha256": "aec0c80fc95c831c58e030f47463eae090dddad730d3cd88371c3d20342d94a5"
     },
     "verify.sh": {
-      "bytes": 1647,
-      "sha256": "fa1ab7fd763700288294adf8fd9970f3d7ca24908cc8aae3e6a36548336b3c3d"
+      "bytes": 1708,
+      "sha256": "2fffc31d5803711fc4f48034fe6405c97058fd438071c9d1fa56394497c24108"
     }
   },
   "problem": "PC-852",

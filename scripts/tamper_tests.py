@@ -164,6 +164,14 @@ def main():
     must_reject("T41_MPRG_wrong_sign_23", lambda: mprg_max(4, +1) > 6, results)
     must_reject("T42_MPRG_weak_penalty_2", lambda: mprg_max(2, -1) > 6, results)
 
+    # T43: Reject incorrect Werner window upper endpoint 0.818 (exact crossover is sqrt(2/3) = 0.816497...)
+    def v_chsh_1(e): return 1.0 / (math.sqrt(2.0) * e)
+    def v_i3x10_1(e): return 6.0 * (1.0 + e) / ((6.0 * math.sqrt(2.0) + 4.0 * math.sqrt(3.0)) * e)
+    must_reject("T43_werner_0818_claim_rejected",
+                lambda: (v_i3x10_1(0.817) > v_chsh_1(0.817)) and (v_i3x10_1(0.818) > v_chsh_1(0.818))
+                        and (v_i3x10_1(0.816) < v_chsh_1(0.816)),
+                results)
+
     # Optional Theorem 4 Bell / local-model tamper tests if results_t4.json exists
     t4_p = os.path.join(ROOT, "data", "results_t4.json")
     if os.path.isfile(t4_p):

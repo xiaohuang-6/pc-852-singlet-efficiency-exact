@@ -78,8 +78,9 @@
         "tight": false
       }
     },
-    "compare_7axis_pcr653": "6/(6*sqrt(2)+4*sqrt(3)-6)",
-    "redundancy_exact_diff": "0",
+    "compare_pcr653_seven_tex": "6/(6*sqrt(2)+4*sqrt(3)-6)",
+    "pcr653_reproduction_exact_diff": "0",
+    "prior_art_status": "REPRODUCTION_CREDITED_TO_PCR653_SEVEN_TEX_AND_2611_37926",
     "all_y_proof_status": "EXACT_ALL_S2_ZERO_GAP"
   },
   "theorem_1b_3orth_equal": {

@@ -101,7 +101,7 @@
       "relative_diff": 4.026e-11,
       "tolerance_rel": 5e-10,
       "flagged": false,
-      "note": "EXACT MATCH: same algebraic constant arises for 3 orthogonal Alice axes vs all S^2 in Bell scenario (Thm 1a) and #653's 7-axis menu!"
+      "note": "EXACT MATCH: same algebraic constant as #653 (paper/seven.tex, 3-coord 10-Bob-axis bound; reproduced as Thm 1a)."
     },
     {
       "id": "AUD-10",
