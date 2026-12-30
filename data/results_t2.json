@@ -1,0 +1,49 @@
+{
+  "BGSS_I3322_exact_local_max": 0,
+  "BGSS_I3322_singlet_coeff_sum": "5",
+  "BGSS_I3322_no_loss_value": "1/4",
+  "BGSS_I3322_eta_one_exact": "2/3",
+  "BGSS_I3322_eta_one_arb": {
+    "mid": "0.6666666666666666666666667",
+    "lo": "0.6666666666666666",
+    "hi": "0.6666666666666666",
+    "rad": 1.0542197943230523e-81
+  },
+  "MPRG_Eq30_x3_local_max": 6,
+  "MPRG_Eq30_x3_saturating": 62,
+  "MPRG_Eq30_x3_total_strategies": 729,
+  "MPRG_Eq30_x3_singlet_coeff": 9,
+  "MPRG_Eq30_eta_equal_exact": "sqrt(2/3)",
+  "hexagon_6word_eta_one_lower": "2/3",
+  "hexagon_6word_square_identity": "2*b*(sqrt(3)*a - b)/3",
+  "equat3_equal_orbit_probs": {
+    "p1": "5/2 - sqrt(6)",
+    "p2b": "5/2 - sqrt(6)",
+    "p2a": "-9/2 + 2*sqrt(6)",
+    "p3b": "1/2"
+  },
+  "equat3_equal_eta_arb": {
+    "mid": "0.816496580927726032732428",
+    "lo": "0.816496580927726",
+    "hi": "0.816496580927726",
+    "rad": 3.265489668950127e-81
+  },
+  "equat3_equal_1pt_P2_proof": "EXACT_SYMBOLIC_ALL_S2_ZERO_GAP",
+  "equat3_equal_exact_residual": "0",
+  "planar_S1_eta_one_exact": "2/pi",
+  "planar_S1_eta_one_arb": {
+    "mid": "0.6366197723675813430755351",
+    "lo": "0.6366197723675814",
+    "hi": "0.6366197723675814",
+    "rad": 1.4814855069130422e-81
+  },
+  "planar_S1_eta_equal_exact": "4/(pi+2)",
+  "planar_S1_eta_equal_arb": {
+    "mid": "0.7779690592966854212388092",
+    "lo": "0.7779690592966855",
+    "hi": "0.7779690592966855",
+    "rad": 2.6493731945330265e-81
+  },
+  "planar_3line_RP1_max_angle": "pi/3",
+  "orth_3axis_angle": "pi/2"
+}

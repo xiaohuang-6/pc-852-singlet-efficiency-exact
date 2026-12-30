@@ -1,0 +1,141 @@
+{
+  "theorem_1a_3orth_one_perfect": {
+    "eta_one_exact": "-21/47 + 3*sqrt(2)/47 + 10*sqrt(3)/47 + 12*sqrt(6)/47",
+    "eta_one_arb": {
+      "mid": "0.6373835250256637289371689",
+      "lo": "0.6373835250256638",
+      "hi": "0.6373835250256638",
+      "rad": 3.623968851686021e-81
+    },
+    "bell_I3x10_local_bound": 6,
+    "bell_I3x10_saturating_words": 26,
+    "bell_I3x10_total_words": 27,
+    "bell_I3x10_quantum_coeff": "-6 + 4*sqrt(3) + 6*sqrt(2)",
+    "orbit_probs_symbolic": {
+      "p1": "-72*sqrt(3)/47 - 30*sqrt(6)/47 + 63*sqrt(2)/47 + 123/47",
+      "p2": "-135*sqrt(2)/47 - 42/47 + 24*sqrt(6)/47 + 114*sqrt(3)/47",
+      "p3": "-42*sqrt(3)/47 - 34/47 + 6*sqrt(6)/47 + 72*sqrt(2)/47"
+    },
+    "orbit_probs_arb": {
+      "p1": {
+        "mid": "0.2958107234266059573321645",
+        "lo": "0.295810723426606",
+        "hi": "0.295810723426606",
+        "rad": 2.075915796641598e-80
+      },
+      "p2": {
+        "mid": "0.4962279780697968985241643",
+        "lo": "0.4962279780697969",
+        "hi": "0.4962279780697969",
+        "rad": 2.6770453820912614e-80
+      },
+      "p3": {
+        "mid": "0.2079612985035971441436712",
+        "lo": "0.2079612985035972",
+        "hi": "0.2079612985035972",
+        "rad": 1.2016984188982476e-80
+      }
+    },
+    "zonotope_face_orbits": {
+      "(0, 0, 1)": {
+        "supp_123": [
+          "1/3",
+          "2/3",
+          "1"
+        ],
+        "exact_diff": "0",
+        "ratio_h_over_eta_norm": "1.0",
+        "tight": true
+      },
+      "(0, 1, 1)": {
+        "supp_123": [
+          "2/3",
+          "1",
+          "1"
+        ],
+        "exact_diff": "0",
+        "ratio_h_over_eta_norm": "1.0",
+        "tight": true
+      },
+      "(1, 1, 1)": {
+        "supp_123": [
+          "1",
+          "1",
+          "3/2"
+        ],
+        "exact_diff": "0",
+        "ratio_h_over_eta_norm": "1.0",
+        "tight": true
+      },
+      "(1, 1, 2)": {
+        "supp_123": [
+          "4/3",
+          "5/3",
+          "2"
+        ],
+        "exact_diff": "(-3*sqrt(6) + 2*sqrt(3) + 3*sqrt(2))/(-3 + 2*sqrt(3) + 3*sqrt(2))",
+        "ratio_h_over_eta_norm": "1.04875478998065745",
+        "tight": false
+      }
+    },
+    "compare_7axis_pcr653": "6/(6*sqrt(2)+4*sqrt(3)-6)",
+    "redundancy_exact_diff": "0",
+    "all_y_proof_status": "EXACT_ALL_S2_ZERO_GAP"
+  },
+  "theorem_1b_3orth_equal": {
+    "eta_equal_exact": "2/(1+sqrt(2))",
+    "eta_equal_arb": {
+      "mid": "0.8284271247461900976033774",
+      "lo": "0.8284271247461901",
+      "hi": "0.8284271247461901",
+      "rad": 4.216879193001308e-81
+    },
+    "eberhard_local_max": 0,
+    "eberhard_saturating_assignments": 45,
+    "eberhard_total_assignments": 81,
+    "eberhard_singlet_coeff": "1/2 + sqrt(2)/2",
+    "orbit_probs_symbolic": {
+      "p0": "0",
+      "p1": "51 - 36*sqrt(2)",
+      "p2": "-93 + 66*sqrt(2)",
+      "p3": "43 - 30*sqrt(2)"
+    },
+    "orbit_probs_arb": {
+      "p1": {
+        "mid": "0.08831175456857824313920593",
+        "lo": "0.08831175456857825",
+        "hi": "0.08831175456857825",
+        "rad": 1.433738922792807e-79
+      },
+      "p2": {
+        "mid": "0.3380951166242732209114558",
+        "lo": "0.3380951166242732",
+        "hi": "0.3380951166242732",
+        "rad": 2.740971470266848e-79
+      },
+      "p3": {
+        "mid": "0.5735931288071485359493383",
+        "lo": "0.5735931288071485",
+        "hi": "0.5735931288071485",
+        "rad": 1.3072325474740407e-79
+      }
+    },
+    "exact_facets_110": {
+      "left_f123": [
+        "0",
+        "1/3",
+        "1"
+      ],
+      "left_exact_diff": "0",
+      "right_f123": [
+        "2/3",
+        "1",
+        "1"
+      ],
+      "right_exact_diff": "0"
+    },
+    "outer_polytope_6plane_vertices_verified": 13,
+    "outer_polytope_min_nonzero_slack": 0.000631329235418323,
+    "all_y_proof_status": "EXACT_ALL_S2_ZERO_GAP"
+  }
+}

@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.pyo
+.DS_Store
+cpp/crosscheck_bin
+cpp/sep31_verify_bin

@@ -1,0 +1,174 @@
+{
+  "total": 42,
+  "rejected": 42,
+  "tests": [
+    {
+      "name": "T01_I3x10_forged_L5",
+      "rejected": true
+    },
+    {
+      "name": "T02_I3x10_dropped_edge",
+      "rejected": true
+    },
+    {
+      "name": "T03_I3x10_dropped_diag",
+      "rejected": true
+    },
+    {
+      "name": "T04_I3x10_weak_penalty_1",
+      "rejected": true
+    },
+    {
+      "name": "T05_I3x10_saturate_at_eta",
+      "rejected": true
+    },
+    {
+      "name": "T06_I3x10_below_eta_no_viol",
+      "rejected": true
+    },
+    {
+      "name": "T07_3orth_prob_sum_tamper",
+      "rejected": true
+    },
+    {
+      "name": "T08_3orth_neg_prob_tamper",
+      "rejected": true
+    },
+    {
+      "name": "T09_3orth_eq_wrong_p2",
+      "rejected": true
+    },
+    {
+      "name": "T10_3orth_eq_missing_3rd_axis_norm",
+      "rejected": true
+    },
+    {
+      "name": "T11_Eberhard_flipped_sign22",
+      "rejected": true
+    },
+    {
+      "name": "T12_Eberhard_dropped_mA",
+      "rejected": true
+    },
+    {
+      "name": "T13_Eberhard_dropped_mB",
+      "rejected": true
+    },
+    {
+      "name": "T14_Eberhard_saturate_2s2m1",
+      "rejected": true
+    },
+    {
+      "name": "T15_I3322_wrong_m0",
+      "rejected": true
+    },
+    {
+      "name": "T16_I3322_wrong_m1",
+      "rejected": true
+    },
+    {
+      "name": "T17_I3322_wrong_s23",
+      "rejected": true
+    },
+    {
+      "name": "T18_I3322_saturate_2_3",
+      "rejected": true
+    },
+    {
+      "name": "T19_hex_dropped_word_marginal",
+      "rejected": true
+    },
+    {
+      "name": "T20_hex_sign_corrupt_constraint",
+      "rejected": true
+    },
+    {
+      "name": "T21_S1_wrong_conv_formula",
+      "rejected": true
+    },
+    {
+      "name": "T22_S1_planar_3orth_angle_fail",
+      "rejected": true
+    },
+    {
+      "name": "T23_MPRG_saturate_sqrt_2_3",
+      "rejected": true
+    },
+    {
+      "name": "T24_3equat_equal_wrong_p3",
+      "rejected": true
+    },
+    {
+      "name": "T25_one_use_curve_factor2_bug",
+      "rejected": true
+    },
+    {
+      "name": "T26_sep_forged_1060",
+      "rejected": true
+    },
+    {
+      "name": "T27_werner_CHSH_11_wrong",
+      "rejected": true
+    },
+    {
+      "name": "T28_werner_I3322_11_wrong",
+      "rejected": true
+    },
+    {
+      "name": "T29_area_exceeds_unit_sq",
+      "rejected": true
+    },
+    {
+      "name": "T30_negative_silence_check",
+      "rejected": true
+    },
+    {
+      "name": "T31_manifest_sha256_tamper_data_byte",
+      "rejected": true
+    },
+    {
+      "name": "T32_manifest_missing_file",
+      "rejected": true
+    },
+    {
+      "name": "T33_pyc_injection",
+      "rejected": true
+    },
+    {
+      "name": "T34_pdf_redistribution_blocked",
+      "rejected": true
+    },
+    {
+      "name": "T35_unbalanced_math_delimiter",
+      "rejected": true
+    },
+    {
+      "name": "T36_path_leak_blocked",
+      "rejected": true
+    },
+    {
+      "name": "T37_verify_refuses_PYTHONOPTIMIZE_1_exit2",
+      "rejected": true
+    },
+    {
+      "name": "T38_verify_refuses_dash_O_exit2",
+      "rejected": true
+    },
+    {
+      "name": "T39_python_O_exit2_guard",
+      "rejected": true
+    },
+    {
+      "name": "T40_MPRG_forged_L5",
+      "rejected": true
+    },
+    {
+      "name": "T41_MPRG_wrong_sign_23",
+      "rejected": true
+    },
+    {
+      "name": "T42_MPRG_weak_penalty_2",
+      "rejected": true
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "schema": "pc-audit/1",
+  "problem": "PC-852",
+  "checked_by_calculation_count": 12,
+  "flagged_count": 3,
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "quant-ph/9905018 (Gisin & Gisin 1999, p. 3)",
+      "claim": "Role-exchange of 1/2 one-perfect model + 1/9 shared silence gives equal efficiency 2/3",
+      "printed_value": 0.6666666666666666,
+      "computed_value": 0.666666666667,
+      "relative_diff": 0.0,
+      "tolerance_rel": 1e-12,
+      "flagged": false,
+      "note": "Matches 2*(1/2)/(1+1/2) = 2/3 identically."
+    },
+    {
+      "id": "AUD-02",
+      "source": "quant-ph/9905018 (Gisin & Gisin 1999, p. 4)",
+      "claim": "CH inequality symmetric threshold 2/(1+sqrt(2)) printed as ~82.8%",
+      "printed_value": 0.828,
+      "computed_value": 0.828427124746,
+      "relative_diff": 0.0005159,
+      "tolerance_rel": 0.0005,
+      "flagged": true,
+      "note": "Exact 0.828427 vs rounded 82.8%."
+    },
+    {
+      "id": "AUD-03",
+      "source": "quant-ph/9905018 (Gisin & Gisin 1999, p. 4)",
+      "claim": "Planar Steiner 'relevant efficiency' printed as 77.8% = 4/(pi+2)",
+      "printed_value": 0.778,
+      "computed_value": 0.777969059297,
+      "relative_diff": 3.977e-05,
+      "tolerance_rel": 0.0005,
+      "flagged": false,
+      "note": "Exact 0.777969 vs rounded 77.8%; holds on S^1 only, fails on 3 orthogonal axes."
+    },
+    {
+      "id": "AUD-04",
+      "source": "quant-ph/0205130 (MPRG 2002, p. 8, Eq. 31)",
+      "claim": "3-setting threshold sqrt(2/3) printed as ~0.8165",
+      "printed_value": 0.8165,
+      "computed_value": 0.816496580928,
+      "relative_diff": 4.187e-06,
+      "tolerance_rel": 0.0001,
+      "flagged": false,
+      "note": "Exact 0.816497 vs rounded 0.8165; Eq. (30) verified over all 729 ternary strategies in T2."
+    },
+    {
+      "id": "AUD-05",
+      "source": "quant-ph/0205130 (MPRG 2002, p. 8, Eq. 34)",
+      "claim": "Eq. (34) threshold (4 + 4/3)/(Q + 2 + 4/3) at Q=3 equals 16/19",
+      "printed_value": 0.8421052631578947,
+      "computed_value": 0.842105263158,
+      "relative_diff": 0.0,
+      "tolerance_rel": 1e-12,
+      "flagged": false,
+      "note": "Matches printed 16/19 = 0.842105263158 identically from Eq. (34) formula."
+    },
+    {
+      "id": "AUD-06",
+      "source": "quant-ph/0205130 (MPRG 2002, p. 8, text below Eq. 31)",
+      "claim": "Crossover emission probability lambda ~= 0.9401 where sqrt(2/3) hits 16/19",
+      "printed_value": 0.9401,
+      "computed_value": 0.940104166667,
+      "relative_diff": 4.432e-06,
+      "tolerance_rel": 0.0001,
+      "flagged": false,
+      "note": "Exact 361/384 = 0.940104 vs printed 0.9401."
+    },
+    {
+      "id": "AUD-07",
+      "source": "quant-ph/0702130 (BGSS 2007, p. 2, Eq. 5)",
+      "claim": "I_3322 one-perfect threshold 1/(1 - Q/M_A) = 2/3 with Q=1/4, M_A=-1/2",
+      "printed_value": 0.6666666666666666,
+      "computed_value": 0.666666666667,
+      "relative_diff": 0.0,
+      "tolerance_rel": 1e-12,
+      "flagged": false,
+      "note": "Exact 2/3; also symmetric I_3322 threshold is 8/9 = 0.888889."
+    },
+    {
+      "id": "AUD-08",
+      "source": "0810.1615v4 (Pal & Vertesi 2009/2014, p. 11)",
+      "claim": "Reported A44 threshold 0.6520 vs PCR-410 certified midpoint 0.6520288514069",
+      "printed_value": 0.652,
+      "computed_value": 0.652028851407,
+      "relative_diff": 4.425e-05,
+      "tolerance_rel": 5e-05,
+      "flagged": false,
+      "note": "Four-decimal rounding agrees with PCR-410 (0.6520288514068, 0.6520288514070)."
+    },
+    {
+      "id": "AUD-09",
+      "source": "2611.37926 (Zambrini Cruzeiro 2026, abstract & Eq. 70)",
+      "claim": "10x3 PM qubit facet threshold 0.6373835250 vs exact 6/(6*sqrt(2)+4*sqrt(3)-6)",
+      "printed_value": 0.637383525,
+      "computed_value": 0.637383525026,
+      "relative_diff": 4.026e-11,
+      "tolerance_rel": 5e-10,
+      "flagged": false,
+      "note": "EXACT MATCH: same algebraic constant arises for 3 orthogonal Alice axes vs all S^2 in Bell scenario (Thm 1a) and #653's 7-axis menu!"
+    },
+    {
+      "id": "AUD-10",
+      "source": "PCR-653 & #1060/#1299 (prior OpenRSI-Physics results)",
+      "claim": "Strict quantitative separation delta_sep = eta_eq_low(653) - 2*eta_one_up(1060)/(1+eta_one_up(1060)) vs #653's gap",
+      "printed_value": 0.0005897,
+      "computed_value": 0.00109909213524,
+      "relative_diff": 0.8638,
+      "tolerance_rel": 0.05,
+      "flagged": true,
+      "note": "FLAGGED UPGRADE: combining PCR-653 lower bound with #1060/#1299 upper bound raises the certified separation from 0.0005897 to 0.0010991 (1.864x)."
+    },
+    {
+      "id": "AUD-11",
+      "source": "Zenodo 24848061 metadata (Pirinen 2026)",
+      "claim": "Role-exchange conversion of 5000/9057 equals 10000/14057",
+      "printed_value": 0.711389343387636,
+      "computed_value": 0.711389343388,
+      "relative_diff": 0.0,
+      "tolerance_rel": 1e-12,
+      "flagged": false,
+      "note": "PDF returned HTTP 403; verified via DataCite metadata API only (no bypass attempted)."
+    },
+    {
+      "id": "AUD-12",
+      "source": "2103.10413 (Marton, Bene & Vertesi 2023)",
+      "claim": "2-copy hyperentangled threshold 0.8086 vs single-copy PCR-653 equal upper bound 0.799219899955",
+      "printed_value": 0.8086,
+      "computed_value": 0.799219899955,
+      "relative_diff": 0.0116,
+      "tolerance_rel": 0.005,
+      "flagged": true,
+      "note": "Distinct physical resource (multiple copies per trial); single-copy PCR-653 already strictly beats the 2-copy 0.8086 bound!"
+    }
+  ],
+  "manual_reading_only_count": 12,
+  "manual_reading_only": [
+    {
+      "source": "quant-ph/9905018",
+      "item": "Sec. 2 p. 3: explicit 1/2 one-perfect model and 75% correlated role-exchange construction (visually inspected gg99_p1.png, gg99_p2.png)."
+    },
+    {
+      "source": "quant-ph/0205130",
+      "item": "Sec. III.C p. 8: Eq. (30) functional, optimal angles (0, pi/3, -pi/3), Eq. (32) low-lambda variant, and Eq. (34) (visually inspected mprg02_p8.png)."
+    },
+    {
+      "source": "quant-ph/0702130",
+      "item": "p. 2: I_3322 Eq. (2), Q=1/4, M_A=-1/2, Eq. (4)-(5), and Werner noise model Eq. (6) (visually inspected bgss07_p2.png)."
+    },
+    {
+      "source": "0810.1615v4",
+      "item": "Sec. VI p. 11: A_34=0.6607, A_44=0.6520, A_50=0.6587 requiring complex settings, and symmetric A_5=0.8214 (visually inspected pv09_p11.png)."
+    },
+    {
+      "source": "0711.3362",
+      "item": "Brunner & Gisin (2008): 26 tight 4422 Bell inequalities; symmetric I_3322 form Eq. (4)."
+    },
+    {
+      "source": "2502.12241v4",
+      "item": "Sekatski, Pauwels, Lobo, Pironio & Brunner (2025): routed Bell tests at arbitrary distances (distinct scenario from PC-852)."
+    },
+    {
+      "source": "2503.21519",
+      "item": "Cieslinski, Vertesi, Kowalczyk & Laskowski (2025): detection efficiency with random measurement settings."
+    },
+    {
+      "source": "2601.03817",
+      "item": "Raveendranath et al. (2026): minimal-complexity steering detection-efficiency thresholds (cites CHSH 0.8284)."
+    },
+    {
+      "source": "2611.37926",
+      "item": "Zambrini Cruzeiro (2026): PM facet (10,2,3,2) attaining 0.6373835250; distinct PM scenario dual to our Theorem 1a."
+    },
+    {
+      "source": "10.1007/s13538-026-02008-8",
+      "item": "Sarubi et al. (2026), Braz. J. Phys.: Crossref metadata verified (open PDF not fetched)."
+    },
+    {
+      "source": "10.21468/SciPostPhysCore.6.2.028",
+      "item": "Boghiu et al. (2023), SciPost Phys. Core: Crossref metadata verified (direct PDF URL returned HTML shell; not bypassed)."
+    },
+    {
+      "source": "10.5281/zenodo.24848061",
+      "item": "Pirinen (2026): DataCite metadata API verified; PDF returned HTTP 403 (not bypassed)."
+    }
+  ]
+}
